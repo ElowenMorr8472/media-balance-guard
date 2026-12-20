@@ -1,0 +1,12 @@
+[package]
+name = "media-balance-guard"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "media-balance-guard"
+path = "src/main.rs"
+
+[lib]
+name = "media_balance_guard"
+path = "src/media_service.rs"
